@@ -280,7 +280,6 @@ h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
 .tl-track { position: relative; flex: 1; height: 18px; border-bottom: 1px solid var(--line); }
 .tl-track i { position: absolute; bottom: -5px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%;
   background: var(--c-survey); box-shadow: 0 0 8px rgba(125, 220, 176, 0.6); animation: pop 0.5s ease both; animation-delay: var(--d); }
-.tl-track i:nth-child(6) { bottom: 6px; }
 @keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 .code-row { display: grid; grid-template-columns: 240px 1fr; gap: 18px; align-items: start; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .code-row:last-child { border-bottom: none; }

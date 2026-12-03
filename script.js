@@ -59,7 +59,7 @@ function liftTally(e, total) {
   let k = 0;
   return `<div class="lift-rows">${rows.map(([label, n, cls]) => `<div class="lift-row ${cls}">
       <div class="lift-label">${label}</div>
-      <div class="lift-dots">${Array.from({ length: n }, () => `<i style="--d:${(k++ * 0.06).toFixed(2)}s"></i>`).join("")}</div>
+      <div class="lift-dots">${Array.from({ length: n }, () => `<i style="--d:${(k++ * 0.025).toFixed(2)}s"></i>`).join("")}</div>
       <div class="lift-n">${n}</div>
     </div>`).join("")}</div>`;
 }
@@ -85,7 +85,7 @@ function renderSurvey() {
   const bar = `<div class="sbar">${c.cats.map(([n, v], i) => `<div style="flex:${v};background:${CAT[i]}" title="${esc(n)}: ${v} of ${c.n}"></div>`).join("")}</div>
     <div class="w-legend" style="margin-top:10px">${c.cats.map(([n, v], i) => `<span><i style="background:${CAT[i]}"></i>${esc(n)} <b>${v}</b></span>`).join("")}</div>`;
 
-  const coping = S.coping.map(([w, n]) => `<span class="cope" style="font-size:${13 + n * 4}px">${esc(w)}</span>`).join("");
+  const coping = S.coping.map(([w, n]) => `<span class="cope" style="font-size:${Math.round(12 + Math.sqrt(n) * 7)}px">${esc(w)}</span>`).join("");
 
   const findings = S.findings.map((f) => `<div class="card finding-card" id="finding-${f.id}">
       <div class="f-stat">${esc(f.stat)}</div>
@@ -107,9 +107,9 @@ function renderSurvey() {
       <h1>Survey</h1>
       <p class="muted">${S.n} anonymous respondents, 18 and older. Every answer was optional.</p>
       ${S.timeline ? `<div class="timeline" title="When responses came in">
-        <span class="muted">12:30 PM</span>
-        <div class="tl-track">${S.timeline.map((m, i) => `<i style="left:${((m - 30) / 125) * 100}%;--d:${i * 0.08}s" title="Response ${i + 1}"></i>`).join("")}</div>
-        <span class="muted">2:35 PM</span>
+        <span class="muted">${(S.timelineLabels || ["", ""])[0]}</span>
+        <div class="tl-track">${S.timeline.map((m, i) => { const [a, b] = S.timelineRange || [Math.min(...S.timeline), Math.max(...S.timeline)]; return `<i style="left:${((m - a) / (b - a)) * 100}%;--d:${i * 0.05}s" title="Response ${i + 1}"></i>`; }).join("")}</div>
+        <span class="muted">${(S.timelineLabels || ["", ""])[1]}</span>
       </div>` : ""}
     </header>
 
@@ -125,7 +125,7 @@ function renderSurvey() {
         <div class="lift-q">If a project could embrace you, what would you want it to do?</div>
         ${liftTally(e, S.n)}
       </div>
-      <blockquote class="lift-pull">Most people didn't ask to be held.<br>They asked to be <span class="pink">lifted</span>.<span>${e.lift} of the ${e.n} people who answered chose lift.</span></blockquote>
+      <blockquote class="lift-pull">Fewer than a quarter asked to be held.<br>Half asked to be <span class="pink">lifted</span>.<span>${e.lift} of the ${e.n} people who answered chose lift.</span></blockquote>
     </div>
 
     <h2>Who answered</h2>

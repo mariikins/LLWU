@@ -1,8 +1,8 @@
 // ===== LLWU RESPONSES SHEET =====
-// Full Google Form export, Nov 2 2026. One duplicate submission removed (same person submitted twice, 3 seconds apart).
+// Full Google Form export, Nov 2–4 2026. One duplicate submission removed (same person submitted twice, 3 seconds apart).
 // Consent column dropped: all respondents agreed.
 DATA.responses = {
- "date": "Nov 2, 2026",
+ "date": "Nov 2–4, 2026",
  "cols": [
   {
    "q": "Age range",
@@ -133,7 +133,7 @@ DATA.responses = {
  ],
  "rows": [
   {
-   "time": "12:42 PM",
+   "time": "Nov 2, 12:42 PM",
    "cells": [
     "18-23",
     "Hispanic or Latin x",
@@ -159,7 +159,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:00 PM",
+   "time": "Nov 2, 1:00 PM",
    "cells": [
     "18-23",
     "Asian",
@@ -185,7 +185,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:04 PM",
+   "time": "Nov 2, 1:04 PM",
    "cells": [
     "35-44",
     "North African",
@@ -211,7 +211,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:09 PM",
+   "time": "Nov 2, 1:09 PM",
    "cells": [
     "18-23",
     "North African",
@@ -237,7 +237,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:11 PM",
+   "time": "Nov 2, 1:11 PM",
    "cells": [
     "18-23",
     "Arab",
@@ -263,7 +263,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:11 PM",
+   "time": "Nov 2, 1:11 PM",
    "cells": [
     "18-23",
     "Black",
@@ -289,7 +289,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:12 PM",
+   "time": "Nov 2, 1:12 PM",
    "cells": [
     "18-23",
     "Black, Southeast Asian",
@@ -315,7 +315,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:14 PM",
+   "time": "Nov 2, 1:14 PM",
    "cells": [
     "18-23",
     "White",
@@ -341,7 +341,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:15 PM",
+   "time": "Nov 2, 1:15 PM",
    "cells": [
     "24-34",
     "Arab",
@@ -367,7 +367,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:20 PM",
+   "time": "Nov 2, 1:20 PM",
    "cells": [
     "18-23",
     "Black",
@@ -393,7 +393,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:23 PM",
+   "time": "Nov 2, 1:23 PM",
    "cells": [
     "18-23",
     "Arab",
@@ -419,7 +419,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:25 PM",
+   "time": "Nov 2, 1:25 PM",
    "cells": [
     "24-34",
     "Asian",
@@ -445,7 +445,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:27 PM",
+   "time": "Nov 2, 1:27 PM",
    "cells": [
     "18-23",
     "Arab",
@@ -471,7 +471,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "1:30 PM",
+   "time": "Nov 2, 1:30 PM",
    "cells": [
     "18-23",
     "Asian",
@@ -497,7 +497,7 @@ DATA.responses = {
    ]
   },
   {
-   "time": "2:29 PM",
+   "time": "Nov 2, 2:29 PM",
    "cells": [
     "24-34",
     "North African",
@@ -520,6 +520,344 @@ DATA.responses = {
     "You do not have to earn love by being everything to everyone. Your needs and feelings matter, too.",
     "Hold you",
     "My sister. She listens without judging, reminds me of my strengths, and makes me feel loved without having to prove anything."
+   ]
+  },
+  {
+   "time": "Nov 2, 2:58 PM",
+   "cells": [
+    "18-23",
+    "Arab",
+    "Female",
+    "Islam",
+    "United States and Jordan",
+    "Control my anger and emotions",
+    "To a certain extent it has to be earned, I think when you love someone you unknowingly and/or knowingly do things to make them feel cared for.",
+    "It was written to happen and that it’s a lesson learned.",
+    "My fears",
+    "My personality because it makes up who I am",
+    "I hope I don’t judge others, but I criticize my appearance and I’m aware of it.",
+    "That I’m sensitive",
+    "Someone who is nice to others without anything in return",
+    "Free spirit",
+    "My traumas",
+    "Distractions",
+    "My heart",
+    "Balance and compromise",
+    "Listen to your mom",
+    "Let you go",
+    "My parents, bought me a present after an accomplishment and said they were proud"
+   ]
+  },
+  {
+   "time": "Nov 2, 3:09 PM",
+   "cells": [
+    "18-23",
+    "South Asian",
+    "Female",
+    "Hinduism",
+    "Singapore and India",
+    "I have started wearing makeup consistently, in a 'no makeup makeup' way and not in an artistic/ expressive way.",
+    "I believe it should to a certain extent. I tend to struggle loving myself when I am less productive, or when I am not as kind as I want to be. I think this came from my relationships with my parents, peers and friends as a child",
+    "I try to tell myself that it is irrelevant to me and that it means they do not perceive me correctly. A lot of times, however, I assume it means there is something wrong with my appearance.",
+    "I am very sensitive/ emotional and care deeply about everything. I am scared to fully express this in fear of getting hurt.",
+    "",
+    "I try not to judge people but when I do its about the way they act in front of other people. If they're trying to seem cool/ smart/ etc around someone else and I can tell its inauthentic. I do sometimes see it in myself too.",
+    "My beliefs about my appearance and relating anything negative in my life to my appearence being bad",
+    "A girl who is passive, polite, makes herself small, and is not in any way an inconvenience for the people around her.",
+    "A social butterfly",
+    "I get upset with myself when I am not good at something academically or socially. I especially get angry when I am unproductive.",
+    "Because I lived outside of the US in a very isolated area, I used the internet to help cope a lot. A lot of media (movies/ tv shows/ songs/ youtube videos/ blogs) made by people who I felt understood by helped me a lot. I also would sleep a LOT.",
+    "I am a very sensitive person, which has always been something I hated about myself, and something that I held myself back because of. I now protect that by being mindful about the people I surround myself with and make sure they are people who value me.",
+    "Communication and compassion",
+    "You are doing just fine, you are not behind, don't be so hard on yourself. You are not a complete person yet. You do not owe to to the world to look a certain way.",
+    "Hold you",
+    "Strangers who have helped me when I was in a difficult time in my life. People who ask me if I'm ok."
+   ]
+  },
+  {
+   "time": "Nov 2, 3:12 PM",
+   "cells": [
+    "18-23",
+    "White",
+    "Female",
+    "Islam",
+    "United States",
+    "Shrunk my standards and am lenient with my expectations. Stayed quiet during some events/convos to not cause any more rift and potential resentment.",
+    "Yes, love should be earned. This is a personal belief, love should be a conscious choice and feeling you allow yourself to have/make. This belief came from the way I love my family, friends, and partner. Is a conscious choice I allow myself to make.",
+    "I see myself through their eyes and try to understand what criteria I didn’t meet. I tell myself that I cannot please everyone and that it’s alright.",
+    "My family trauma and anxiety.",
+    "I show the quiet side of myself more because I am embarrassed and ashamed of my chaotic , loud family side that I hide away from. I try to identify away from that and more so with the quiet, more soft version of myself.",
+    "Their family upbringing and social/ financial status. I don’t always see it in myself , but I definitely can. It’s just a way for me to Read their environment.",
+    "Any belief that shrinks my existence as a woman. I would and am unlearning every misogynistic belief that was placed on me such as being told that women should be homemakers and or to not priories working and having an education.",
+    "Someone with good morals, who isn’t driven by money, power or greed, but rather a sense of community and compassion. Someone who chooses kindness and is selfless.",
+    "I was always taught to be ashamed, but I’m sure I could’ve been a bit more free in my thinking and creativity especially as a child. Shame does not play a role in my life now, as least not as much as it used to.",
+    "The part that made mistakes in the past, that hurt people. I’m angry that I didn’t think through a lot of my Dec decisions before making them.",
+    "YouTube, books, shows, and my friends. Self help and women empowerment helped a lot as well.",
+    "My background and identity. Where I come from ethnically and my culture. I didn’t always hate it per se, but it was controversial and uncomfortable for me to bring up in the past.",
+    "Balance and compromise",
+    "Don’t rush anything. Think decisions through more than once. Go out and live, don’t shrink yourself to please others. There is no reward in it.",
+    "Let you go",
+    "My wonderful boyfriend. He has always supported me in my mental health and my career progression. Always pushing me to be a better version of myself."
+   ]
+  },
+  {
+   "time": "Nov 2, 5:28 PM",
+   "cells": [
+    "24-34",
+    "Asian",
+    "Female",
+    "Christianity",
+    "somewhere in Asia",
+    "Go out joining friends' gathering more, be more open-mind and use my extrovert personality to have conversation with people, try to switch my perspective to others to understand why people would have different thoughts.",
+    "sometimes you do need to make efforts to earn love, cause everything people did for you, you did not take it as granted said by my sister in law haha",
+    "There's one person that me and my friend know she tends to judge people. We think it's because she went to good schools, having a high-paid job, maybe how she got these achievement made she tend to be the best at everything, and that standard went too far, that she also reflects that to the others which is not respecting others, though.",
+    "my fear to the childhood memories",
+    "I try to show the same personality of myself in different languages",
+    "I quietly judge people who likes to judge people lol, I would think what makes the person like that and why judging matters more than just having a nice conversation to the person.",
+    "Tolerate doesn't equal to the virtue of hard work.",
+    "Always follow what your parents and families want you to be.",
+    "",
+    "Why did I not stand my opinion more stronger when facing a weird rule at my former job.",
+    "running and playing basketball",
+    "",
+    "Communication and compassion",
+    "spend more time with grandma, cause life is unpredictable",
+    "Let you go",
+    "I would love to bring \"You did a great job!\" culture to Asia lol"
+   ]
+  },
+  {
+   "time": "Nov 2, 7:11 PM",
+   "cells": [
+    "24-34",
+    "Arab",
+    "Female",
+    "Islam",
+    "Saudi Arabia",
+    "Being kind and having a pure heart that loves and wishes good for others",
+    "I don’t think love should have to be earned. I think that belief comes from growing up feeling like you have to do certain things to deserve love.",
+    "sometimes I overthink it and wonder if I did something wrong or if I just wasn’t good enough.",
+    "I tend to hide my vulnerable side because I get afraid of being misunderstood.",
+    "i usually show the strong and independent side of myself because I don’t want people to see when I’m struggling.",
+    "Depending on the person but mostly I have criticism on their manners and treatment towards one another. I sometimes do see it in myself.",
+    "The need of everyone to like me in order to feel good about myself.",
+    "It taught me that a good person is a person with a white pure heart that wishes the best for others. A good person would be happy for others even when they are more successful and doing better. A good person means helping others when in need",
+    "I was a little kid who wouldn’t care about anything",
+    "I’m angry at the times I couldn’t have control over my anger/emotions",
+    "Strengthening my faith, being closer to God. And becoming closer to my family",
+    "Yes. How sensitive I was, but now I see it as something special because it allows me to care deeply and understand others",
+    "Communication and compassion",
+    "Keep trying and never give up on the things you love",
+    "Lift you",
+    "My parents. They celebrated me and told me how proud they are of me"
+   ]
+  },
+  {
+   "time": "Nov 2, 7:35 PM",
+   "cells": [
+    "18-23",
+    "Asian",
+    "Female",
+    "Catholic",
+    "China",
+    "I’ve never really cared whether the things I do make other people love me or not.",
+    "I think it should be the other way around. You shouldn't change yourself just to make someone love you. You should change because you believe it will make you a better person, and someone might naturally be attracted to who you've become.",
+    "If the other person convinces me that they have a better point, I’ll feel like I should do better.",
+    "I hide different parts of myself from different people. It's not that I'm scared to show them, I just don't think it's necessary.",
+    "I often show my straightforward side because I think being direct makes it easier for people to understand what I mean and avoid misunderstandings.",
+    "I tend to judge people who react emotionally, just vent their feelings, and refuse to accept anyone's advice. I don't think I have this problem myself.",
+    "I don't think there are any beliefs about myself that I need to change, only habits I want to improve.",
+    "Someone who doesn't cause trouble for others, or at least understands when they're asking for a favor and knows how to return it.",
+    "Someone who doesn't cause trouble for others, or at least understands when they're asking for a favor and knows how to return it.",
+    "My procrastination and the difficulties I have because of ADHD.",
+    "",
+    "Support from my friends, not suppressing my feelings, and sometimes letting myself indulge in unhealthy habits like binge eating and excessive drinking. I gave myself time to recover, and once I got through those difficult periods, I stopped those habits.",
+    "Balance and compromise",
+    "No matter what choice you make, you'll probably end up regretting something. Focus more on what you can still do in the future.",
+    "Let you go",
+    "My parents once again tried to force me to do something I didn't want to do because they believed it was the only option. I didn't like it, but I didn't know how to argue against them. My friend found an alternative they hadn't considered and challenged their reasoning with clear, logical arguments."
+   ]
+  },
+  {
+   "time": "Nov 2, 11:18 PM",
+   "cells": [
+    "18-23",
+    "Asian",
+    "Female",
+    "Christianity",
+    "United States",
+    "Journal, lots of internal thinking, dress how I want to dreas",
+    "I think it has to be earned in regards to myself but not for others. I think this came from my parents.",
+    "I say I’ve been through worse so I can move on.",
+    "My feelings of failure",
+    "How I dress/outward appearance, since it receives positive feedback",
+    "Hyperfocusing on brand names/trendy items. I see it in myself when purchasing electronics.",
+    "That I am behind",
+    "Proactive, overachieving",
+    "I was extroverted",
+    "My procrastination and inaction",
+    "My friends, who taught me different ways to look at things and live and my cat.",
+    "I used to hate my ethnicity but now I take pride in it.",
+    "Communication and compassion",
+    "You’re doing okay",
+    "Lift you",
+    "Strangers I met while on solo trips who are now my friends said that I’m cheerful and friendly, and enjoy my presence."
+   ]
+  },
+  {
+   "time": "Nov 3, 9:48 AM",
+   "cells": [
+    "18-23",
+    "Arab",
+    "Female",
+    "Islam",
+    "USA",
+    "I’ve challenged and pushed myself",
+    "No, I don’t believe love has to be earned. I’m not sure where it came from.",
+    "I tell myself that their weird",
+    "Probably a super goofy side",
+    "I show tuffer and more crazy side",
+    "I judge them when they’re overally bubbly. I don’t see it in myself.",
+    "Maybe that I’m akward sometimes? I don’t really know.",
+    "Getting a good education and being empathetic to others",
+    "I was much more of a free spirit",
+    "Certain moments when I didn’t realize someone was being evil.",
+    "Talking to others helps me get out of my own head.",
+    "Probably my free spirit",
+    "Communication and compassion",
+    "Probably that I’m a fun person to be around.",
+    "Lift you",
+    "My mom, she celebrates my wins more than me."
+   ]
+  },
+  {
+   "time": "Nov 3, 11:05 AM",
+   "cells": [
+    "18-23",
+    "Asian",
+    "Female",
+    "Islam",
+    "United States",
+    "I’ve learned to communicate better, be more understanding, and give people grace. I love hard, and when I care about someone, I CARE. But I’ve also learned that being easy to love doesn’t mean being easy to play with 😭. I have high standards, but I give the same energy I expect. I’m a lover girl with boundaries, basically",
+    "I believe everyone deserves love, but access to me? That’s earned. 😭 I don’t think I should have to prove I’m worthy of being loved, and neither should anyone else. But trust, loyalty, and a place in my life come with consistency and effort. I think that comes from knowing my worth and realizing that love without respect isn’t enough. My standards are high because I know how much I’m willing to give.",
+    "I remind myself that I’m not everyone’s cup of tea, and that’s perfectly fine because I’m not on the menu for everybody 😭. Of course, I have feelings, and sometimes things hurt because I genuinely care. I’ll reflect on whether there’s something I can learn, but I’m not going to question my entire worth because someone doesn’t see it I know my heart, I know my intentions, and what’s meant for me won’t require me to beg to be chosen",
+    "give off very independent, I got this energy, but deep down I’m such a lover girl",
+    "I think I show my independent side more because I’ve always wanted to be someone who can stand on her own. Princess treatment is appreciated, but independence is nonnegotiable.",
+    "I see the good in people, sometimes even when they’ve given me every reason not to. So yes, I judge a little, but I also understand because my heart has definitely tried to negotiate with my standards before.",
+    "I want to unlearn the idea that asking for help makes me weak or that I always have to be the bigger person. Like yes, I’m a strong independent woman, but can someone please take something off my plate for once??? 😭 I deserve to be taken care of too.",
+    "Growing up, I feel like being a good girl meant being respectful, understanding, forgiving, and always thinking about everyone else’s feelings. Basically, be kind, be successful, look presentable, don’t complain, and somehow make everyone happy 😭. But I’ve learned that being a good person doesn’t mean being a people pleaser. I can have a good heart, high standards, strong opinions, and boundaries. I’m allowed to say no and still be a good person",
+    "I want to get back to being that version of myself who wasn’t afraid to be excited about things, show love, or take up space without worrying about being judged.",
+    "Probably the version of me that gave people too many chances and ignored things I knew deep down weren’t right. I can be so understanding that sometimes I forget to extend that same understanding to myself. I get frustrated thinking about the times I stayed quiet to keep the peace or accepted less than I deserved because I saw potential in someone. Like girl, we are not running a rehabilitation center 😭. But I’m learning to forgive that version of myself because she genuinely had good intentions. I never want to lose my soft heart, I just want to be smarter about who gets access to it",
+    "My faith, family reminding myself that everything happens for a reason",
+    "Definitely how much I do for peopel and care Having a soft heart in this generation is practically a full-time job 😭",
+    "Communication and compassion",
+    "I’d tell her to stop being so hard on herself. You don’t have to have your entire life figured out, you don’t have to make everyone happy, and you definitely don’t have to shrink yourself to make other people comfortable Also, please stop stressing over things that won’t even matter in five years 😭. You’re going to become a woman your younger self would be so proud of. And yes girl, we still love nice things, but now we know our peace is the real luxury",
+    "Lift you",
+    "Definitely the people who believed in me even when I was doubting myself. Especially my family and the people closest to me who constantly remind me of what I’m capable of. I love when someone notices the little things"
+   ]
+  },
+  {
+   "time": "Nov 3, 11:28 AM",
+   "cells": [
+    "18-23",
+    "White",
+    "Female",
+    "Christianity",
+    "United States",
+    "be as positive as possible",
+    "I believe that love is usually not earned. most people give it freely, whether they mean to or not. love is bigger than commodity. i think my mom taught me this.",
+    "if i feel like i did something wrong to earn that judgement, then i tell myself ill do better next time. if i feel like i didnt deserve it, then ill just tell myself its a them problem and i cant make everyone like me.",
+    "i don’t think i hide myself anymore. in highschool i was hiding my sexuality, and i was stifling a lot of my real personality to fit in better, but i don’t do this anymore.",
+    "my positivity joy, fake it til you make it baby!!",
+    "If a person is extremely negative then i will think to myself they need a better mindset in order to be happy, but yes of course i see that within myself, i just really try to control my mindset. I tell myself there will be more good days.",
+    "That I am lazy",
+    "a good person is someone who wants to make all of our lives a better place. people who don’t let society shape them into greedy self-focused people, but truly empathetic people. loyal people. people who hold fast to what they believe in",
+    "extremely extroverted and outspoken",
+    "the negativity and judgement within me",
+    "reading, listening to music, creating art",
+    "i’m not sure!",
+    "Balance and compromise",
+    "don’t let anyone tear you down, including yourself. you can be confident, it doesn’t make you a bitch.",
+    "Hold you",
+    "hearing my college friends tell me their perspective of me, it was all extremely positive, it was the first time i felt truly comfortable with myself for years."
+   ]
+  },
+  {
+   "time": "Nov 3, 3:25 PM",
+   "cells": [
+    "18-23",
+    "Asian",
+    "Female",
+    "Islam",
+    "Singapore",
+    "At my current age, I don't really alter parts of myself to make myself easier to love. However, in my formative years I have definitely made certain parts of myself more palatable to others. I would spend a lot of time on my appearance and suppressed parts of my personality (i.e., forced myself to be more extroverted etc)",
+    "No, I think love shouldn't have to feel like a reward for some kind of performance. I think the belief that love has to be earned could probably stem from childhood environments or even culture and media.",
+    "Now, I don't really hold that much resentment towards people who judge or reject me. I tell myself that often times the way people act towards you is more of a reflection of how they feel internally.",
+    "I think a part of me that I don't intentionally hide would be the fact that I do have substantial thoughts about certain topics, but especially since I am not particularly the most out-spoken person and I think about things a lot before verbally expressing them, by the time I've formed thoughts or opinions, I feel like people have moved on from the topic. I think I'm afraid that my tendency to do that results in me coming across very surface-level.",
+    "I think the part of myself I show most often to others would be my sense of humour. I think that part of me comes out most naturally.",
+    "I think I try not to judge other people too much, I probably judge myself more than others.",
+    "I think just based on where and how I grew up, where people tend to not share their opinions and thoughts as openly, I would really like to unlearn not thinking my thoughts and opinions hold much weight. I think that even if whatever I have to say isn't entirely helpful or groundbreaking, it could still lead to a stimulating conversation.",
+    "Just purely based on the cultural environment I grew up in, I think I had a very distorted view of what a good person is. Someone who was religious or appears religious looks like a \"good person\", especially when I was younger. Obviously I no longer think that way, but it is something I've had to unlearn in my late teens when I started to form my own opinions about people.",
+    "I don't remember not feeling shame, I think I was always conscious of how I appeared to others even at a young age due to my upbringing.",
+    "I try not to hold any anger or resentment towards myself.",
+    "I think an act that I've always turned to throughout my life is writing. Writing and processing my thoughts in a journal always allows me to cope better. I think with an outlet like writing, I'm able to better understand myself and my emotions in comparison to if I were to just keep thinking about something.",
+    "I used to hate how deeply I felt everything, and how often people (loved ones or otherwise) would call me sensitive. Whether it was in an endearing way or not, I didnt like being called sensitive because I thought it made me sound weak. As an adult, I think feeling deeply is something I have grown to like about myself. I also used to want to make myself \"smaller\", often thinking about how much easier it would have been if I didn't have such \"unattainable\" goals and how much happier I would have been if I were to just be content with what I currently had. I think that desire to want to do things no one else in my immediate circle or family has done has only made me a more driven person, and I hold on to that drive to push me to do things I once thought impossible.",
+    "Communication and compassion",
+    "That she is capable of all the things she dreams about.",
+    "Let you go",
+    "I think an instance where I felt like someone understood me more than I understand myself even, was when my boyfriend kept reminding me that the goals I set for myself aren't unattainable, and that I am capable. Even if I don't feel very capable of doing everything by myself in a foreign country, a phone call with my boyfriend would make me feel proud of myself for even attempting. I think he's sometimes able to see the potential in me that I struggle to recognise in myself, and reminds me that I've already come further than I realise."
+   ]
+  },
+  {
+   "time": "Nov 4, 4:31 PM",
+   "cells": [
+    "18-23",
+    "Arab",
+    "Female",
+    "Islam",
+    "USA",
+    "To make myself easier to love, I have learned how to love and prioritize myself above all. Having a strong sense of self and identity means you know what relationships are worth investing time and energy and also allows you to be your authentic self to the people and show up for those you love.",
+    "I do not think love has to be earned, it is unconditional. However, at the same time, it requires effort. On one hand I do not think that we should give out love easily to anyone, but when it comes too friends and family that love is unconditional and sometimes we do not get to choose who we love.",
+    "When I feel rejected or judged by others, I tell myself it happened because not everyone has the same preferences. I had to learn that not everyone has to like you and that's okay. People play different roles in each others lives and not everyone is meant to be your best friend.",
+    "I find it hard for my true personality to be shown quickly to others. I feel like there is only a handful of people who know my authentic personality and the rest feels like an act.",
+    "Often times I show myself as being very neutral/accomodating/people pleasing. It comes from the fact that I always feel the need to be on good terms with everyone around me even if it comes at the expense of not saying what I truly think or feel.",
+    "",
+    "I want to truly believe and learn that people can love me and want to spend time with me without there being an ulterior motive.",
+    "Based on my religion and culture a \"good girl\" does not drink/smoke/party she has to dress modestly, not argue with her parents and be content staying home and giving up certain experiences.",
+    "When I was a child I was more authentically myself. I had lots of niche interests that I learned to be ashamed about because they weren't \"cool\". I would play video games, read books, watch anime but in my schools growing up this was seen as embarassing.",
+    "I am angry that I gave people chances that they did not deserve. I wish I learned how to have boundaries earlier.",
+    "Religion, talking to my friends about situations, distracting myself with other things.",
+    "",
+    "Communication and compassion",
+    "The world is bigger than where you are right now and soon you'll have the opportunity to explore it - be patient and enjoy growing up.",
+    "Lift you",
+    "Hearing words of affirmation from my friends."
+   ]
+  },
+  {
+   "time": "Nov 4, 6:41 PM",
+   "cells": [
+    "24-34",
+    "Black",
+    "Female",
+    "Islam",
+    "United States of America",
+    "I sometimes do not address things that annoy me or insult me in the moment. I don't want to come off too sensitive or start an argument. I need time to process what was said to me and sometimes I've noticed ... that gives room to more disrespect. People \"like\" me but I notice they do not \"respect\" me.",
+    "I don't believe that love needs to be earned, especially by yourself. I think it depends on the love though. I think romantic love can be different, because it has phases and people do not deserve a certain amount of love from you if they do not show a pattern of safety. Love from family and friends should not need to be earned. There is a basic level of love everyone on the planet deserves. My beliefs come from my own values and morals and also the mistakes I’ve made in the past from giving people a level of love I assumed was normal but for some it was a lot of love. I learned that not everyone wants to receive love (for whatever reasons they personally have), they do believe they need to earn it.",
+    "When I feel this way I usually stay to myself and distance myself from those people. I usually ask myself if there was anything I’d done that could’ve caused the judgement or rejection. I have a bad habit of ruminating especially if the interaction was confrontational. So I usually separate myself from those people completely. But I always keep a mental note that they are not “safe” people for me.",
+    "My whimsical side lol. That side of me is only to be shared around people I know for a fact are safe people for me. I share bits and pieces from time to time but never the full self because I’ve had past reactions that didn’t serve me well. There’s a certain way I noticed woman are “supposed” to behave. And a certain way “black woman” are “supposed” to behave and when you don’t fit into the stereotypes or assigned personality people give you at times, the reaction can be unsettling and sometimes even cost you. So I try my best to read the room and give people what they can handle capacity wise without compromising who I really am.",
+    "I wouldn’t say I exaggerate anything per se. But the version I show of myself as of lately is the more neutral version of myself. This is mostly because I’m in primarily in a learning environment and I’m absorbing a lot of information and different people. So I stay (for the most part) neutral and open to others.",
+    "Lol I honestly judge peoples outfits.. because I can kind of tell what algorithm they’re on. I know that sounds so bad. But people who tend to follow every fashion trend give me a vibe that they don’t ask themselves a lot questions maybe? And care a lot about fitting in and being relevant. I’m constantly asking myself if I like something because I like it or if its just trendy at the moment or if I’ve been influenced to “look a certain way” to fit in or seem like a certain kind of person. So yeah… I’m also actively judging myself also.",
+    "That I must be a certain “way” or kind of person in order to receive good things. I feel a strange pressure to be perfect even though its impossible and I’m far from that.",
+    "Although my perspective on this has changed but when I was younger I thought being a good person meant being nice to everyone and saying yes to as many things as you can and not being difficult. Today I think a good person looks like someone with integrity and great delivery of good and bad messages. These people are usually filled with light so they tend to attract a lot of people around them but they know when/where to draw the line, and people respect them for it.",
+    "I was probably around 10 years old and completely shameless. I was a kid so it was a lot of running around, being loud and dancing and what felt like endless creativity.",
+    "I'm really annoyed at all the times I was successfully rage baited by people I consider absolute losers now lol. The people that rage baited me actually thought highly of me lol thats why they wanted a reaction out of me and to cause chaos in my life. I gave away precious energy to energy vampires that needed that validation. If I had understood this when it was all happening I’d be happier with myself.",
+    "Honestly ramadhan as I've gotten older means a lot to me. I do a lot of reflection around this time and never miss a prayer. Another thing has been being completely honest with myself . Always allowing myself to cry, be angry and get whatever emotion inside of me completely out. I do psychology research to understand my emotions and reactions as well.",
+    "I used to hate being African because of how often I got teased about it in school. Now I'm a lot more proud of where I'm from and I don't tolerate any ignorant jokes about it. I make it appoint to use specific terminology when speaking about African people as well because of how casual the dehumanization is in everyday language.",
+    "Communication and compassion",
+    "You're actually not weird, you're just brave enough to be yourself.",
+    "Hold you",
+    "My boyfriend does this for me often. He verbally reminds me a lot that I'm smart, beautiful and that I can accomplish whatever it is I'm trying to accomplish. He speaks a lot of life into me. He always gives me my space so I can focus on what I need to focus on to reach my goals."
    ]
   }
  ]
